@@ -1,0 +1,12 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.11, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\ABHISHEK  PAWAR\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\ABHISHEK  PAWAR\Desktop\SWYNEX-Build-CI-test
+collecting ... collected 4 items
+
+tests/test_pipeline.py::test_t01_normal_input PASSED                     [ 25%]
+tests/test_pipeline.py::test_t02_missing_file PASSED                     [ 50%]
+tests/test_pipeline.py::test_t02_empty_csv PASSED                        [ 75%]
+tests/test_pipeline.py::test_t03_constraint_violation PASSED             [100%]
+
+============================== 4 passed in 0.13s ==============================

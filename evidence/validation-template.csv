@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"data/practice-data.csv passes validation (valid=true, 24/24 rows, 0 errors)","valid=true, total_rows=24, valid_rows=24, errors=[]",PASS,"output/validation_report.json; evidence/pytest-output.txt (test_t01_normal_input)"
+T02,Missing or empty input,"Missing or empty CSV fails cleanly (valid=false, clear error message)","Both missing file and empty CSV returned valid=false with total_rows=0 and expected errors",PASS,"evidence/pytest-output.txt (test_t02_missing_file, test_t02_empty_csv)"
+T03,Constraint violation,"Invalid stage, status, negative duration, and duplicate run_id fail validation","valid=false, total_rows=2, valid_rows=1; all 4 constraint errors caught",PASS,"evidence/pytest-output.txt (test_t03_constraint_violation)"
